@@ -195,6 +195,7 @@ def search_script(query: str, top_k: int = 3) -> str:
 
 
 agent = Agent(
+    name = "Back to the future Assistant",
     instructions=(
         "You answer questions about the movie *Back to the Future*.\n"
         "When needed, call the `search_script` tool to fetch passages, "

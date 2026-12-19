@@ -4,7 +4,6 @@ from agents import Agent, OpenAIChatCompletionsModel, Runner, set_tracing_disabl
 import chromadb
 from openai import OpenAI, AsyncOpenAI
 import tiktoken
-from agents import Agent, Runner, function_tool  # OpenAI Agents SDK
 from dotenv import load_dotenv
 
 # Load environment variables from .env file
