@@ -1,0 +1,265 @@
+31/10/2026 12:53:32.657 [INFO] ************************************ VTI START ***************************************
+31/10/2026 12:53:32.657 [INFO] VTI Version 6.1.1 (October 14, 2026)
+31/10/2026 12:53:32.657 [INFO] V93000 VGEM Tester Interface starting.......................
+31/10/2026 12:53:32.657 [INFO] Reading default config file: /etc/opt/AdvantestTestCell/vgem/vti/smt7/vti.ini
+31/10/2026 12:53:32.658 [INFO] Current user login: demo
+31/10/2026 12:53:32.658 [INFO] VTI config default local data path is = /home/demo/data
+31/10/2026 12:53:32.658 [INFO] VTI config default workspace  path is = /home/demo/prodprogs
+31/10/2026 12:53:32.658 [INFO] ONLINE_MODE read in from config as = 1
+31/10/2026 12:53:32.658 [INFO] ONLINE_MODE will be set to: ONLINE
+31/10/2026 12:53:32.658 [INFO] BOARD_ID_ADDRESS is set as: 0
+31/10/2026 12:53:32.658 [INFO] FILTER_RUNTIME_ERRORS read in from config as: 1
+31/10/2026 12:53:32.658 [INFO] FILTER_RUNTIME_ERRORS is set to: true
+31/10/2026 12:53:32.658 [INFO] SKIP_PROBE_CARD_ID read in from config as: 1
+31/10/2026 12:53:32.658 [INFO] SKIP_PROBE_CARD_ID is set to: true
+31/10/2026 12:53:32.658 [INFO] USE_PYTHON_PRETEST_SETUP read in from config as: 0
+31/10/2026 12:53:32.658 [ERROR] USE_PYTHON_PRETEST_SETUPwas set to invalid value in /etc/opt/AdvantestTestCell/vgem/vti/smt7/vti.ini
+31/10/2026 12:53:32.658 [INFO] USE_PYTHON_PRETEST_SETUP is set to: false
+31/10/2026 12:53:35.658 [INFO] Created Hold Queue for Lot Start
+31/10/2026 12:53:35.658 [INFO] BuildStateMachine: Overriding default state machine xml - ./state_machine.xml
+31/10/2026 12:53:35.658 [INFO] BuildStateMachine: Loading XML configuration from - /etc/opt/AdvantestTestCell/vgem/vti/smt7/vti_state_machine.xml
+31/10/2026 12:53:35.658 [INFO] HVM Session Info Thread started
+31/10/2026 12:53:35.658 [INFO] No SmarTest session running for user login: demo
+31/10/2026 12:53:37.697 [INFO] Running test cell event monitor thread..
+31/10/2026 12:53:37.697 [INFO] Starting HVM API Event Loop...
+31/10/2026 12:53:39.697 [INFO] DMH Thread started
+31/10/2026 12:53:39.697 [INFO] EVENT StartInit {L L}
+31/10/2026 12:53:39.697 [INFO] Sending status message to VUI on INFORMATION_BOX mailbox...
+31/10/2026 12:53:39.697 [INFO] STATE = eInit
+31/10/2026 12:53:39.697 [INFO] Event Sent: RC_STARTINIT
+31/10/2026 12:53:39.697 [INFO] ----------------------State Machine Process Begin--------------------
+31/10/2026 12:53:39.697 [INFO] State Machine: Event RC_STARTINIT
+31/10/2026 12:53:39.697 [INFO] State Machine: enter StartInitFromHost
+31/10/2026 12:53:39.698 [INFO] Remote Command Received: INFO OFF-LINE
+31/10/2026 12:53:39.698 [INFO] Remote Command Received: INFO REMOTE
+31/10/2026 12:53:39.700 [INFO] removed existing safe device folder: /home/demo/safe_device_smt7
+31/10/2026 12:53:39.704 [INFO] extracted safe device folder: /home/demo/safe_device_smt7
+31/10/2026 12:53:39.704 [INFO] Performing device file checks.
+31/10/2026 12:53:39.704 [INFO] Smartest is NOT online
+31/10/2026 12:53:39.704 [INFO] START Smartest in StartInit....
+31/10/2026 12:53:39.704 [WARN] No lock file to remove
+31/10/2026 12:53:39.704 [INFO] State Machine: Method associated with:  RC_STARTINIT_VTI_INIT executed
+31/10/2026 12:53:39.704 [INFO] State Machine: Previous State: VTI_INIT New State: VTI_INIT
+31/10/2026 12:53:39.704 [INFO] ----------------------State Machine Process End----------------------
+
+31/10/2026 12:53:39.704 [INFO] Command Interface: startSmarTest
+31/10/2026 12:53:39.704 [INFO] ONLINE_MODE =  ONLINE
+31/10/2026 12:53:39.704 [INFO] USER_MODE   =  SUPERVISOR
+31/10/2026 12:53:39.705 [ERROR] from sendCommandReplyException:ILLEGAL_OPERATION - the '.device_inuse_soc' or '.device_inuse_soc@' file does not exist in the HOME directory
+31/10/2026 12:53:39.705 [INFO] Sending Runtime Error
+31/10/2026 12:53:39.705 [INFO] EVENT received = PEV_RUNTIME_ERROR
+31/10/2026 12:53:39.705 [INFO] EVENT RuntimeError {L {L {A PortID} {U1 {}}} {L {A RuntimeErrorCode} {A {ERROR:ILLEGAL_OPERATION - the .device_inuse_soc or .device_inuse_soc@ file does not exist in the HOME directory}}} }
+31/10/2026 12:53:39.705 [INFO] STATE = eStandby
+31/10/2026 14:54:34.936 [FATAL] HVM API Event Loop was terminated...
+31/10/2026 14:55:01.095 [INFO] ************************************ VTI START ***************************************
+31/10/2026 14:55:01.095 [INFO] VTI Version 6.1.1 (October 14, 2026)
+31/10/2026 14:55:01.095 [INFO] V93000 VGEM Tester Interface starting.......................
+31/10/2026 14:55:01.095 [INFO] Reading default config file: /etc/opt/AdvantestTestCell/vgem/vti/smt7/vti.ini
+31/10/2026 14:55:01.096 [INFO] Current user login: demo
+31/10/2026 14:55:01.096 [INFO] VTI config default local data path is = /home/demo/data
+31/10/2026 14:55:01.096 [INFO] VTI config default workspace  path is = /home/demo/prodprogs
+31/10/2026 14:55:01.096 [INFO] ONLINE_MODE read in from config as = 1
+31/10/2026 14:55:01.096 [INFO] ONLINE_MODE will be set to: ONLINE
+31/10/2026 14:55:01.096 [INFO] BOARD_ID_ADDRESS is set as: 0
+31/10/2026 14:55:01.096 [INFO] FILTER_RUNTIME_ERRORS read in from config as: 1
+31/10/2026 14:55:01.096 [INFO] FILTER_RUNTIME_ERRORS is set to: true
+31/10/2026 14:55:01.096 [INFO] SKIP_PROBE_CARD_ID read in from config as: 1
+31/10/2026 14:55:01.096 [INFO] SKIP_PROBE_CARD_ID is set to: true
+31/10/2026 14:55:01.096 [INFO] USE_PYTHON_PRETEST_SETUP read in from config as: 0
+31/10/2026 14:55:01.096 [ERROR] USE_PYTHON_PRETEST_SETUPwas set to invalid value in /etc/opt/AdvantestTestCell/vgem/vti/smt7/vti.ini
+31/10/2026 14:55:01.096 [INFO] USE_PYTHON_PRETEST_SETUP is set to: false
+31/10/2026 14:55:04.096 [INFO] Created Hold Queue for Lot Start
+31/10/2026 14:55:04.096 [INFO] BuildStateMachine: Overriding default state machine xml - ./state_machine.xml
+31/10/2026 14:55:04.096 [INFO] BuildStateMachine: Loading XML configuration from - /etc/opt/AdvantestTestCell/vgem/vti/smt7/vti_state_machine.xml
+31/10/2026 14:55:04.096 [INFO] HVM Session Info Thread started
+31/10/2026 14:55:04.097 [INFO] No SmarTest session running for user login: demo
+31/10/2026 14:55:06.136 [INFO] Running test cell event monitor thread..
+31/10/2026 14:55:06.136 [INFO] Starting HVM API Event Loop...
+31/10/2026 14:55:08.136 [INFO] DMH Thread started
+31/10/2026 14:55:08.136 [INFO] EVENT StartInit {L L}
+31/10/2026 14:55:08.136 [INFO] Sending status message to VUI on INFORMATION_BOX mailbox...
+31/10/2026 14:55:08.136 [INFO] STATE = eInit
+31/10/2026 14:55:08.136 [INFO] Event Sent: RC_STARTINIT
+31/10/2026 14:55:08.137 [INFO] ----------------------State Machine Process Begin--------------------
+31/10/2026 14:55:08.137 [INFO] Remote Command Received: INFO OFF-LINE
+31/10/2026 14:55:08.137 [INFO] State Machine: Event RC_STARTINIT
+31/10/2026 14:55:08.137 [INFO] State Machine: enter StartInitFromHost
+31/10/2026 14:55:08.137 [INFO] Remote Command Received: INFO REMOTE
+31/10/2026 14:55:08.140 [INFO] removed existing safe device folder: /home/demo/safe_device_smt7
+31/10/2026 14:55:08.144 [INFO] extracted safe device folder: /home/demo/safe_device_smt7
+31/10/2026 14:55:08.144 [INFO] Performing device file checks.
+31/10/2026 14:55:08.144 [INFO] Smartest is NOT online
+31/10/2026 14:55:08.144 [INFO] START Smartest in StartInit....
+31/10/2026 14:55:08.144 [WARN] No lock file to remove
+31/10/2026 14:55:08.144 [INFO] State Machine: Method associated with:  RC_STARTINIT_VTI_INIT executed
+31/10/2026 14:55:08.144 [INFO] State Machine: Previous State: VTI_INIT New State: VTI_INIT
+31/10/2026 14:55:08.144 [INFO] ----------------------State Machine Process End----------------------
+
+31/10/2026 14:55:08.144 [INFO] Command Interface: startSmarTest
+31/10/2026 14:55:08.144 [INFO] ONLINE_MODE =  ONLINE
+31/10/2026 14:55:08.144 [INFO] USER_MODE   =  SUPERVISOR
+31/10/2026 14:55:08.144 [ERROR] from sendCommandReplyException:ILLEGAL_OPERATION - the '.device_inuse_soc' or '.device_inuse_soc@' file does not exist in the HOME directory
+31/10/2026 14:55:08.144 [INFO] Sending Runtime Error
+31/10/2026 14:55:08.145 [INFO] EVENT received = PEV_RUNTIME_ERROR
+31/10/2026 14:55:08.145 [INFO] EVENT RuntimeError {L {L {A PortID} {U1 {}}} {L {A RuntimeErrorCode} {A {ERROR:ILLEGAL_OPERATION - the .device_inuse_soc or .device_inuse_soc@ file does not exist in the HOME directory}}} }
+31/10/2026 14:55:08.145 [INFO] STATE = eStandby
+31/10/2026 14:58:20.110 [FATAL] HVM API Event Loop was terminated...
+31/10/2026 15:01:32.799 [INFO] ************************************ VTI START ***************************************
+31/10/2026 15:01:32.799 [INFO] VTI Version 6.1.1 (October 14, 2026)
+31/10/2026 15:01:32.799 [INFO] V93000 VGEM Tester Interface starting.......................
+31/10/2026 15:01:32.799 [INFO] Reading default config file: /etc/opt/AdvantestTestCell/vgem/vti/smt7/vti.ini
+31/10/2026 15:01:32.800 [INFO] Current user login: demo
+31/10/2026 15:01:32.800 [INFO] VTI config default local data path is = /home/demo/data
+31/10/2026 15:01:32.800 [INFO] VTI config default workspace  path is = /home/demo/prodprogs
+31/10/2026 15:01:32.800 [INFO] ONLINE_MODE read in from config as = 1
+31/10/2026 15:01:32.800 [INFO] ONLINE_MODE will be set to: ONLINE
+31/10/2026 15:01:32.800 [INFO] BOARD_ID_ADDRESS is set as: 0
+31/10/2026 15:01:32.800 [INFO] FILTER_RUNTIME_ERRORS read in from config as: 1
+31/10/2026 15:01:32.800 [INFO] FILTER_RUNTIME_ERRORS is set to: true
+31/10/2026 15:01:32.800 [INFO] SKIP_PROBE_CARD_ID read in from config as: 1
+31/10/2026 15:01:32.800 [INFO] SKIP_PROBE_CARD_ID is set to: true
+31/10/2026 15:01:32.800 [INFO] USE_PYTHON_PRETEST_SETUP read in from config as: 0
+31/10/2026 15:01:32.800 [ERROR] USE_PYTHON_PRETEST_SETUPwas set to invalid value in /etc/opt/AdvantestTestCell/vgem/vti/smt7/vti.ini
+31/10/2026 15:01:32.800 [INFO] USE_PYTHON_PRETEST_SETUP is set to: false
+31/10/2026 15:01:35.801 [INFO] Created Hold Queue for Lot Start
+31/10/2026 15:01:35.801 [INFO] BuildStateMachine: Overriding default state machine xml - ./state_machine.xml
+31/10/2026 15:01:35.801 [INFO] BuildStateMachine: Loading XML configuration from - /etc/opt/AdvantestTestCell/vgem/vti/smt7/vti_state_machine.xml
+31/10/2026 15:01:35.801 [INFO] HVM Session Info Thread started
+31/10/2026 15:01:35.801 [INFO] No SmarTest session running for user login: demo
+31/10/2026 15:01:37.840 [INFO] Running test cell event monitor thread..
+31/10/2026 15:01:37.840 [INFO] Starting HVM API Event Loop...
+31/10/2026 15:01:39.840 [INFO] DMH Thread started
+31/10/2026 15:01:39.840 [INFO] EVENT StartInit {L L}
+31/10/2026 15:01:39.840 [INFO] Sending status message to VUI on INFORMATION_BOX mailbox...
+31/10/2026 15:01:39.840 [INFO] STATE = eInit
+31/10/2026 15:01:39.840 [INFO] Event Sent: RC_STARTINIT
+31/10/2026 15:01:39.840 [INFO] ----------------------State Machine Process Begin--------------------
+31/10/2026 15:01:39.840 [INFO] State Machine: Event RC_STARTINIT
+31/10/2026 15:01:39.840 [INFO] State Machine: enter StartInitFromHost
+31/10/2026 15:01:39.843 [INFO] removed existing safe device folder: /home/demo/safe_device_smt7
+31/10/2026 15:01:39.858 [INFO] extracted safe device folder: /home/demo/safe_device_smt7
+31/10/2026 15:01:39.858 [INFO] Performing device file checks.
+31/10/2026 15:01:39.858 [INFO] Smartest is NOT online
+31/10/2026 15:01:39.858 [INFO] START Smartest in StartInit....
+31/10/2026 15:01:39.858 [WARN] No lock file to remove
+31/10/2026 15:01:39.858 [INFO] State Machine: Method associated with:  RC_STARTINIT_VTI_INIT executed
+31/10/2026 15:01:39.858 [INFO] State Machine: Previous State: VTI_INIT New State: VTI_INIT
+31/10/2026 15:01:39.858 [INFO] ----------------------State Machine Process End----------------------
+
+31/10/2026 15:01:39.859 [INFO] Command Interface: startSmarTest
+31/10/2026 15:01:39.859 [INFO] ONLINE_MODE =  ONLINE
+31/10/2026 15:01:39.859 [INFO] USER_MODE   =  SUPERVISOR
+31/10/2026 15:01:39.859 [ERROR] from sendCommandReplyException:ILLEGAL_OPERATION - the '.device_inuse_soc' or '.device_inuse_soc@' file does not exist in the HOME directory
+31/10/2026 15:01:39.859 [INFO] Sending Runtime Error
+31/10/2026 15:01:39.859 [INFO] EVENT received = PEV_RUNTIME_ERROR
+31/10/2026 15:01:39.859 [INFO] EVENT RuntimeError {L {L {A PortID} {U1 {}}} {L {A RuntimeErrorCode} {A {ERROR:ILLEGAL_OPERATION - the .device_inuse_soc or .device_inuse_soc@ file does not exist in the HOME directory}}} }
+31/10/2026 15:01:39.859 [INFO] STATE = eStandby
+31/10/2026 15:01:40.473 [INFO] Remote Command Received: INFO OFF-LINE
+31/10/2026 15:01:40.474 [INFO] Remote Command Received: INFO REMOTE
+31/10/2026 15:04:19.511 [FATAL] HVM API Event Loop was terminated...
+31/10/2026 15:04:50.135 [INFO] ************************************ VTI START ***************************************
+31/10/2026 15:04:50.135 [INFO] VTI Version 6.1.1 (October 14, 2026)
+31/10/2026 15:04:50.135 [INFO] V93000 VGEM Tester Interface starting.......................
+31/10/2026 15:04:50.135 [INFO] Reading default config file: /etc/opt/AdvantestTestCell/vgem/vti/smt7/vti.ini
+31/10/2026 15:04:50.136 [INFO] Current user login: demo
+31/10/2026 15:04:50.136 [INFO] VTI config default local data path is = /home/demo/data
+31/10/2026 15:04:50.136 [INFO] VTI config default workspace  path is = /home/demo/prodprogs
+31/10/2026 15:04:50.136 [INFO] ONLINE_MODE read in from config as = 1
+31/10/2026 15:04:50.136 [INFO] ONLINE_MODE will be set to: ONLINE
+31/10/2026 15:04:50.136 [INFO] BOARD_ID_ADDRESS is set as: 0
+31/10/2026 15:04:50.136 [INFO] FILTER_RUNTIME_ERRORS read in from config as: 1
+31/10/2026 15:04:50.136 [INFO] FILTER_RUNTIME_ERRORS is set to: true
+31/10/2026 15:04:50.136 [INFO] SKIP_PROBE_CARD_ID read in from config as: 1
+31/10/2026 15:04:50.136 [INFO] SKIP_PROBE_CARD_ID is set to: true
+31/10/2026 15:04:50.136 [INFO] USE_PYTHON_PRETEST_SETUP read in from config as: 0
+31/10/2026 15:04:50.136 [ERROR] USE_PYTHON_PRETEST_SETUPwas set to invalid value in /etc/opt/AdvantestTestCell/vgem/vti/smt7/vti.ini
+31/10/2026 15:04:50.136 [INFO] USE_PYTHON_PRETEST_SETUP is set to: false
+31/10/2026 15:04:53.136 [INFO] Created Hold Queue for Lot Start
+31/10/2026 15:04:53.136 [INFO] BuildStateMachine: Overriding default state machine xml - ./state_machine.xml
+31/10/2026 15:04:53.136 [INFO] BuildStateMachine: Loading XML configuration from - /etc/opt/AdvantestTestCell/vgem/vti/smt7/vti_state_machine.xml
+31/10/2026 15:04:53.136 [INFO] HVM Session Info Thread started
+31/10/2026 15:04:53.136 [INFO] No SmarTest session running for user login: demo
+31/10/2026 15:04:55.175 [INFO] Running test cell event monitor thread..
+31/10/2026 15:04:55.175 [INFO] Starting HVM API Event Loop...
+31/10/2026 15:04:57.175 [INFO] DMH Thread started
+31/10/2026 15:04:57.175 [INFO] EVENT StartInit {L L}
+31/10/2026 15:04:57.175 [INFO] Sending status message to VUI on INFORMATION_BOX mailbox...
+31/10/2026 15:04:57.175 [INFO] STATE = eInit
+31/10/2026 15:04:57.175 [INFO] Event Sent: RC_STARTINIT
+31/10/2026 15:04:57.175 [INFO] ----------------------State Machine Process Begin--------------------
+31/10/2026 15:04:57.175 [INFO] State Machine: Event RC_STARTINIT
+31/10/2026 15:04:57.175 [INFO] State Machine: enter StartInitFromHost
+31/10/2026 15:04:57.178 [INFO] removed existing safe device folder: /home/demo/safe_device_smt7
+31/10/2026 15:04:57.193 [INFO] extracted safe device folder: /home/demo/safe_device_smt7
+31/10/2026 15:04:57.193 [INFO] Performing device file checks.
+31/10/2026 15:04:57.193 [INFO] created device file: /home/demo/.device_inuse_soc@ckm05aeh01ts602
+31/10/2026 15:04:57.193 [INFO] Smartest is NOT online
+31/10/2026 15:04:57.193 [INFO] START Smartest in StartInit....
+31/10/2026 15:04:57.193 [WARN] No lock file to remove
+31/10/2026 15:04:57.194 [INFO] State Machine: Method associated with:  RC_STARTINIT_VTI_INIT executed
+31/10/2026 15:04:57.194 [INFO] State Machine: Previous State: VTI_INIT New State: VTI_INIT
+31/10/2026 15:04:57.194 [INFO] ----------------------State Machine Process End----------------------
+
+31/10/2026 15:04:57.194 [INFO] Command Interface: startSmarTest
+31/10/2026 15:04:57.194 [INFO] ONLINE_MODE =  ONLINE
+31/10/2026 15:04:57.194 [INFO] USER_MODE   =  SUPERVISOR
+31/10/2026 15:04:57.194 [ERROR] from sendCommandReplyException:ILLEGAL_OPERATION - the '.device_inuse_soc' or '.device_inuse_soc@' file does not exist in the HOME directory
+31/10/2026 15:04:57.194 [INFO] Sending Runtime Error
+31/10/2026 15:04:57.194 [INFO] EVENT received = PEV_RUNTIME_ERROR
+31/10/2026 15:04:57.194 [INFO] EVENT RuntimeError {L {L {A PortID} {U1 {}}} {L {A RuntimeErrorCode} {A {ERROR:ILLEGAL_OPERATION - the .device_inuse_soc or .device_inuse_soc@ file does not exist in the HOME directory}}} }
+31/10/2026 15:04:57.194 [INFO] STATE = eStandby
+31/10/2026 15:04:57.500 [INFO] Remote Command Received: INFO OFF-LINE
+31/10/2026 15:04:57.501 [INFO] Remote Command Received: INFO REMOTE
+31/10/2026 15:07:45.184 [FATAL] HVM API Event Loop was terminated...
+31/10/2026 15:08:36.163 [INFO] ************************************ VTI START ***************************************
+31/10/2026 15:08:36.163 [INFO] VTI Version 6.1.1 (October 14, 2026)
+31/10/2026 15:08:36.163 [INFO] V93000 VGEM Tester Interface starting.......................
+31/10/2026 15:08:36.163 [INFO] Reading default config file: /etc/opt/AdvantestTestCell/vgem/vti/smt7/vti.ini
+31/10/2026 15:08:36.164 [INFO] Current user login: demo
+31/10/2026 15:08:36.164 [INFO] VTI config default local data path is = /home/demo/data
+31/10/2026 15:08:36.164 [INFO] VTI config default workspace  path is = /home/demo/prodprogs
+31/10/2026 15:08:36.164 [INFO] ONLINE_MODE read in from config as = 1
+31/10/2026 15:08:36.164 [INFO] ONLINE_MODE will be set to: ONLINE
+31/10/2026 15:08:36.164 [INFO] BOARD_ID_ADDRESS is set as: 0
+31/10/2026 15:08:36.164 [INFO] FILTER_RUNTIME_ERRORS read in from config as: 1
+31/10/2026 15:08:36.164 [INFO] FILTER_RUNTIME_ERRORS is set to: true
+31/10/2026 15:08:36.164 [INFO] SKIP_PROBE_CARD_ID read in from config as: 1
+31/10/2026 15:08:36.164 [INFO] SKIP_PROBE_CARD_ID is set to: true
+31/10/2026 15:08:36.164 [INFO] USE_PYTHON_PRETEST_SETUP read in from config as: 0
+31/10/2026 15:08:36.164 [ERROR] USE_PYTHON_PRETEST_SETUPwas set to invalid value in /etc/opt/AdvantestTestCell/vgem/vti/smt7/vti.ini
+31/10/2026 15:08:36.164 [INFO] USE_PYTHON_PRETEST_SETUP is set to: false
+31/10/2026 15:08:39.164 [INFO] Created Hold Queue for Lot Start
+31/10/2026 15:08:39.164 [INFO] BuildStateMachine: Overriding default state machine xml - ./state_machine.xml
+31/10/2026 15:08:39.164 [INFO] BuildStateMachine: Loading XML configuration from - /etc/opt/AdvantestTestCell/vgem/vti/smt7/vti_state_machine.xml
+31/10/2026 15:08:39.164 [INFO] HVM Session Info Thread started
+31/10/2026 15:08:39.164 [INFO] No SmarTest session running for user login: demo
+31/10/2026 15:08:41.204 [INFO] Running test cell event monitor thread..
+31/10/2026 15:08:41.204 [INFO] Starting HVM API Event Loop...
+31/10/2026 15:08:43.204 [INFO] DMH Thread started
+31/10/2026 15:08:43.204 [INFO] EVENT StartInit {L L}
+31/10/2026 15:08:43.204 [INFO] Sending status message to VUI on INFORMATION_BOX mailbox...
+31/10/2026 15:08:43.204 [INFO] STATE = eInit
+31/10/2026 15:08:43.204 [INFO] Event Sent: RC_STARTINIT
+31/10/2026 15:08:43.205 [INFO] Remote Command Received: INFO OFF-LINE
+31/10/2026 15:08:43.205 [INFO] ----------------------State Machine Process Begin--------------------
+31/10/2026 15:08:43.205 [INFO] State Machine: Event RC_STARTINIT
+31/10/2026 15:08:43.205 [INFO] State Machine: enter StartInitFromHost
+31/10/2026 15:08:43.205 [INFO] Remote Command Received: INFO REMOTE
+31/10/2026 15:08:43.208 [INFO] removed existing safe device folder: /home/demo/safe_device_smt7
+31/10/2026 15:08:43.223 [INFO] extracted safe device folder: /home/demo/safe_device_smt7
+31/10/2026 15:08:43.223 [INFO] Performing device file checks.
+31/10/2026 15:08:43.223 [INFO] Smartest is NOT online
+31/10/2026 15:08:43.223 [INFO] START Smartest in StartInit....
+31/10/2026 15:08:43.223 [WARN] No lock file to remove
+31/10/2026 15:08:43.223 [INFO] State Machine: Method associated with:  RC_STARTINIT_VTI_INIT executed
+31/10/2026 15:08:43.223 [INFO] State Machine: Previous State: VTI_INIT New State: VTI_INIT
+31/10/2026 15:08:43.223 [INFO] ----------------------State Machine Process End----------------------
+
+31/10/2026 15:08:43.224 [INFO] Command Interface: startSmarTest
+31/10/2026 15:08:43.224 [INFO] ONLINE_MODE =  ONLINE
+31/10/2026 15:08:43.224 [INFO] USER_MODE   =  SUPERVISOR
+31/10/2026 15:08:43.224 [ERROR] from sendCommandReplyException:ILLEGAL_OPERATION - the '.device_inuse_soc' or '.device_inuse_soc@' file does not exist in the HOME directory
+31/10/2026 15:08:43.224 [INFO] Sending Runtime Error
+31/10/2026 15:08:43.224 [INFO] EVENT received = PEV_RUNTIME_ERROR
+31/10/2026 15:08:43.224 [INFO] EVENT RuntimeError {L {L {A PortID} {U1 {}}} {L {A RuntimeErrorCode} {A {ERROR:ILLEGAL_OPERATION - the .device_inuse_soc or .device_inuse_soc@ file does not exist in the HOME directory}}} }
+31/10/2026 15:08:43.224 [INFO] STATE = eStandby
